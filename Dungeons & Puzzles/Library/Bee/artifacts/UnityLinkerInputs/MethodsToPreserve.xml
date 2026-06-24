@@ -1,0 +1,18 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="AudioController">
+			<method name="SaveVolumeButton"/>
+			<method name="SaveVolumeButton"/>
+			<method name="SaveVolumeButton"/>
+		</type>
+		<type fullname="PauseMenu">
+			<method name="Resume"/>
+		</type>
+		<type fullname="SceneChange">
+			<method name="Scenes"/>
+			<method name="Scenes"/>
+			<method name="Scenes"/>
+			<method name="Scenes"/>
+		</type>
+	</assembly>
+</linker>

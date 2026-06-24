@@ -1,0 +1,772 @@
+fileFormatVersion: 2
+guid: 7122f95d2c96b0d4f9b083c90193a6ab
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WI
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 480
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956fc4b82b2522149a6221b8d4c49722
+      internalID: -1016108361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WI2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 480
+        width: 41
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f1430de8ace9f499b9e544df268907
+      internalID: -807820981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WI3
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 480
+        width: 39
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f063794225e42e7458331e6a234a3cc9
+      internalID: 1087288522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WI4
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 480
+        width: 38
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e189fbfcd1ddc642afed2fa9092ff82
+      internalID: 1854520886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 400
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 920303070a3966d46ab552b901b5c303
+      internalID: 972615739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 400
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc1ced607bf4334681012bf5ea7702f
+      internalID: 425057272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW2
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 400
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73ff1ef0c3d35e1458b4e36f6a7cc4f4
+      internalID: 962676752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW3
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 400
+        width: 40
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e181929574d95242991fd0b1ed523f6
+      internalID: 443611545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 320
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c519e8aea2dfdd6408ac1a2f7f64225e
+      internalID: -987286271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 320
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c898cdf95b05884ea4ba2c8ccc7c4ee
+      internalID: 317945636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW6
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 320
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c04fb547b64f6442a454307a3acbdc2
+      internalID: 1378256673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 320
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8edc8914f94abbf4c9afd99f12c3cc38
+      internalID: 1428468906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 240
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c85292dd54849c3479ca8ba8ac80f3e7
+      internalID: 2007200416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 240
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd657f230d56524ca5b91da2ae650b1
+      internalID: -2087367626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 240
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 688a08967b2208f408f8fb6c5093621a
+      internalID: -50120348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW11
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 240
+        width: 40
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e520f65d0ba2748a88efd41e86e2b5
+      internalID: 605198518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW12
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 160
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d08d152934cfd4489cbff144be9775
+      internalID: 236498677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WW13
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 160
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff2344ed910d2646a1c6a985734cd3e
+      internalID: 1152916686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WJ
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 160
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 915315d4a70c54744b82843cb5ac68c9
+      internalID: -1396286976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WJ2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 160
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eea38baa1273914ca2dc6cbdc95f783
+      internalID: -1806566383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WJ3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 80
+        width: 37
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a05f7c53101f6c4293214a5e8c55cd2
+      internalID: -1637777713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WJ4
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 80
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ca3a0c4a93f2e45a5aab42f938c4f1
+      internalID: -1514405757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WM
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 80
+        width: 49
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9fc53586dda8424383f2102702571ee
+      internalID: -187122996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WM2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 80
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d6ab878d70390a47b56d33c25b997a0
+      internalID: 891965767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WM3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 0
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb864541fb377646b91de8c00702f5a
+      internalID: 1741915385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Wizard 1_30: 1284258657
+      Wizard 1_17: 1010297443
+      WM: -187122996
+      WW3: 443611545
+      Wizard 1_21: -1648772172
+      Wizard 1_55: 321763642
+      Wizard 1_13: -1457346907
+      Wizard 1_23: -1039143876
+      Wizard 1_18: -2061107546
+      Wizard 1_76: -1898329294
+      Wizard 1_94: 628888885
+      Wizard 1_47: 132627409
+      Wizard 1_64: 1193624957
+      Wizard 1_61: -420139317
+      WJ: -1396286976
+      WW: 972615739
+      Wizard 1_20: -143268456
+      WI: -1016108361
+      WW9: -2087367626
+      Wizard 1_51: 1808970567
+      WI3: 1087288522
+      Wizard 1_31: -1991086572
+      Wizard 1_15: -1579728484
+      Wizard 1_87: -976771937
+      Wizard 1_34: -1553808383
+      Wizard 1_79: -2103616114
+      Wizard 1_89: -2060911089
+      Wizard 1_44: 949022943
+      Wizard 1_66: 1667654269
+      Wizard 1_84: 1991284098
+      Wizard 1_12: -407507586
+      Wizard 1_60: -1167345201
+      Wizard 1_36: -2146453149
+      Wizard 1_70: -1022333282
+      WI4: 1854520886
+      Wizard 1_5: -129345722
+      Wizard 1_14: -1044047612
+      Wizard 1_16: 464471609
+      Wizard 1_39: -526779499
+      Wizard 1_97: -679460741
+      Wizard 1_2: -145537997
+      Wizard 1_19: -1779073017
+      WJ2: -1806566383
+      Wizard 1_71: -1800917125
+      WJ4: -1514405757
+      Wizard 1_54: -893274905
+      WW4: -987286271
+      Wizard 1_69: 1232498466
+      Wizard 1_96: -1036547568
+      Wizard 1_38: -340770918
+      Wizard 1_32: 1642235566
+      Wizard 1_82: -326361179
+      Wizard 1_3: 191368114
+      Wizard 1_62: -2018043330
+      Wizard 1_1: 378046658
+      Wizard 1_7: 1105747028
+      Wizard 1_65: 307608571
+      Wizard 1_95: -1464489591
+      Wizard 1_68: 1598634807
+      WW8: 2007200416
+      Wizard 1_6: -1496838957
+      Wizard 1_37: 1197844539
+      Wizard 1_88: 29247684
+      Wizard 1_35: -651686696
+      Wizard 1_85: 814599762
+      Wizard 1_0: 1604960828
+      Wizard 1_78: 476912678
+      Wizard 1_48: 1863134822
+      WI2: -807820981
+      Wizard 1_53: -340336862
+      WW10: -50120348
+      Wizard 1_77: 292592145
+      Wizard 1_46: -813850779
+      Wizard 1_81: -1740825296
+      Wizard 1_52: -2136103273
+      Wizard 1_45: 1319929524
+      WM2: 891965767
+      Wizard 1_29: 1118586385
+      WW11: 605198518
+      Wizard 1_28: 93979830
+      Wizard 1_98: 424406738
+      Wizard 1_49: 1752469821
+      WW12: 236498677
+      WW13: 1152916686
+      WM3: 1741915385
+      WW5: 317945636
+      Wizard 1_80: -664171358
+      WW6: 1378256673
+      Wizard 1_22: 835307712
+      Wizard 1_33: 926504900
+      Wizard 1_86: -1268188497
+      Wizard 1_63: -1839879425
+      WW2: 962676752
+      WW7: 1428468906
+      Wizard 1_50: -1111066002
+      Wizard 1_83: -1049892044
+      Wizard 1_67: -1781292173
+      WW1: 425057272
+      WJ3: -1637777713
+      Wizard 1_4: 26465196
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

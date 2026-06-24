@@ -1,0 +1,902 @@
+fileFormatVersion: 2
+guid: 142b09360befe144995026d202a2a928
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Elf 3_6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 800
+        width: 53
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fed8c77c40bd702489a36568dd67af61
+      internalID: -94746790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_7
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 800
+        width: 53
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd2054c026e00a34aa9471ac80596d33
+      internalID: -2002249927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_8
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 800
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2349b3bb6dbdbbe488ec769b306ceb42
+      internalID: -1582122025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_18
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 720
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edda49ada3403814dae7eccd46b24c22
+      internalID: -789904247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_19
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 720
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed46a03840625af46a1ea50f85dcf967
+      internalID: -136382828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_20
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 720
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc4da69cbf14ea418addb0b102599ae
+      internalID: -284087025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b11ca76afb36ef4b8307ed11942bcc9
+      internalID: 54163054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 640
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed69deb285d0bfa4bbea628b8adf9818
+      internalID: 1574123569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_32
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 640
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1963d0e6a40186b40be0cc1d0defd58e
+      internalID: 652195983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0500fa23beca3b24d8d8cf4b6dba1981
+      internalID: -2073729060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_43
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 560
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eac498769d1a80a44b65ba310e87042c
+      internalID: 1617145067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_44
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 560
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40639f28f219eed4ba4c5a92cabecdfd
+      internalID: -272092600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 54
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70cd0d48c2f65d246941cbf4321c0005
+      internalID: -1023704486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_55
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 480
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7737a97b4d9ed7c48bf6406b9a2717af
+      internalID: 1293725894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_56
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 55
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a5abb065a99fdf4a8a54407a785727c
+      internalID: 367273653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b8c9cd6fd010ca4ea8df111edaa22d2
+      internalID: -631835209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_70
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 400
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9edee521e94c2e34cb8a4c257f46e7a4
+      internalID: -1529436512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_74
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 400
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a65189851150d3a499a66fae660e9772
+      internalID: -1954806000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d344c0be75ded47a1b49e0f948d9f7
+      internalID: 1133179602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_76
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 55
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3540828b3cca3b546a701727f7a9264d
+      internalID: 93583397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_77
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 321
+        width: 55
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4d8968226441149bf12b83cd9d02ae
+      internalID: 973980361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_81
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 240
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c051560917bd3845ae42178bc346b2f
+      internalID: -1721258202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_82
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 240
+        width: 35
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5587eaefa3d4639479a6bc30dfa14650
+      internalID: -528008603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_83
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 240
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87b2de0f8514a5d4fa5339feb30f5ae2
+      internalID: 2058602648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_87
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 160
+        width: 38
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 275a002c89931564f91a3e5f24dd2846
+      internalID: 458054643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_88
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 160
+        width: 40
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c0ef3ed58a6c8143b4d035c03275b5d
+      internalID: 1202679170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_89
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 160
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a377b85bf9d444d4ab64371bcc9a3291
+      internalID: 417596507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_99
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 80
+        width: 38
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83a99acc93991c4fb9e06d4d4bf6eb7
+      internalID: -505282818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_100
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 80
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3c8807f42c11b4ebb4b78b6bc9c3eb
+      internalID: 2082912018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_101
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 80
+        width: 38
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34312a4b208038a41909a81d96888556
+      internalID: 1459398041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Elf 3_103
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313e77acd28647140bb11c7ec0a93a1c
+      internalID: -1387586890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Elf 3_27: 515603875
+      Elf 3_79: -31330749
+      Elf 3_46: -1149079779
+      Elf 3_45: 1084940790
+      Elf 3_73: -2017649745
+      Elf 3_16: 1833926786
+      Elf 3_100: 2082912018
+      Elf 3_14: 1475385118
+      Elf 3_102: 7807803
+      Elf 3_9: -86938397
+      Elf 3_43: 1617145067
+      Elf 3_50: 183654524
+      Elf 3_80: 464058268
+      Elf 3_65: -1361597066
+      Elf 3_42: -2073729060
+      Elf 3_72: 222467117
+      Elf 3_91: -432363317
+      Elf 3_84: -1663370739
+      Elf 3_71: 1479215175
+      Elf 3_98: -2094709100
+      Elf 3_60: -580784981
+      Elf 3_68: 1147964979
+      Elf 3_8: -1582122025
+      Elf 3_48: 1772060617
+      Elf 3_78: -1075615677
+      Elf 3_99: -505282818
+      Elf 3_69: -1973470213
+      Elf 3_97: -181382980
+      Elf 3_93: 110760502
+      Elf 3_41: 1567856653
+      Elf 3_85: 366025412
+      Elf 3_7: -2002249927
+      Elf 3_62: 508310613
+      Elf 3_19: -136382828
+      Elf 3_11: 909708096
+      Elf 3_39: -56291596
+      Elf 3_5: -1483472373
+      Elf 3_49: 246635162
+      Elf 3_12: -1083653088
+      Elf 3_17: -100748662
+      Elf 3_6: -94746790
+      Elf 3_51: -894805859
+      Elf 3_87: 458054643
+      Elf 3_38: 1611039821
+      Elf 3_21: 177949690
+      Elf 3_31: 1574123569
+      Elf 3_56: 367273653
+      Elf 3_96: 104452339
+      Elf 3_4: 123301985
+      Elf 3_15: -142162853
+      Elf 3_64: -496909552
+      Elf 3_88: 1202679170
+      Elf 3_86: -188764778
+      Elf 3_32: 652195983
+      Elf 3_92: -644508058
+      Elf 3_67: 325710754
+      Elf 3_103: -1387586890
+      Elf 3_77: 973980361
+      Elf 3_74: -1954806000
+      Elf 3_83: 2058602648
+      Elf 3_3: 1149830355
+      Elf 3_1: 189512773
+      Elf 3_47: -976215793
+      Elf 3_20: -284087025
+      Elf 3_33: 717537505
+      Elf 3_66: -631835209
+      Elf 3_90: 1510715888
+      Elf 3_82: -528008603
+      Elf 3_30: 54163054
+      Elf 3_70: -1529436512
+      Elf 3_36: -469967258
+      Elf 3_25: -81832402
+      Elf 3_54: -1023704486
+      Elf 3_44: -272092600
+      Elf 3_101: 1459398041
+      Elf 3_23: -1076030656
+      Elf 3_35: -1267142555
+      Elf 3_22: 764119670
+      Elf 3_26: 1705475379
+      Elf 3_37: -248871923
+      Elf 3_89: 417596507
+      Elf 3_34: -1024372730
+      Elf 3_61: -1319176100
+      Elf 3_24: 952484637
+      Elf 3_2: 411765816
+      Elf 3_0: 907344406
+      Elf 3_18: -789904247
+      Elf 3_13: -1252289179
+      Elf 3_63: 2110540543
+      Elf 3_40: 243713150
+      Elf 3_94: 1426774507
+      Elf 3_58: -1487698402
+      Elf 3_59: 1875211267
+      Elf 3_81: -1721258202
+      Elf 3_29: 2113703448
+      Elf 3_52: 1271409696
+      Elf 3_75: 1133179602
+      Elf 3_57: -1299994425
+      Elf 3_28: 85534561
+      Elf 3_53: 1857002306
+      Elf 3_10: -39182500
+      Elf 3_76: 93583397
+      Elf 3_55: 1293725894
+      Elf 3_95: -1870197820
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

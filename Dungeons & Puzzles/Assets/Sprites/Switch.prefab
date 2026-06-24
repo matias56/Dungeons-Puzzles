@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1705581411732794235
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7145777633260897159}
+  - component: {fileID: 3560220021605869315}
+  m_Layer: 0
+  m_Name: Switch
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7145777633260897159
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705581411732794235}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3560220021605869315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705581411732794235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b65e166ecf539644cb3fa38163788c5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  elf: {fileID: -3188579130312556388, guid: b7f7979f8efab8a4c88b540d5c49ebe5, type: 3}
+  dwarf: {fileID: -1691651556414073252, guid: da1067f4d751a614cb230a6be0899dfa, type: 3}
+  wiz: {fileID: -4353364282904142425, guid: 7c772e144f71e8c4d83efd78ca602c31, type: 3}
+  box: {fileID: 8917091561805796528, guid: 24514f8a809a02e4990edb4be319406c, type: 3}
+  elfActive: 0
+  dwarfActive: 0
+  wizActive: 0
+  boxActive: 0

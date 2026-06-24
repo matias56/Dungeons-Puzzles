@@ -1,0 +1,978 @@
+fileFormatVersion: 2
+guid: 0f3745c8b135041488390f4effa11a74
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 30
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DwarfIdle_8
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 512
+        width: 46
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5, y: 0.515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10736885d45cacf49b24cd9f048911d6
+      internalID: 1740799973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_9
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 512
+        width: 46
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5, y: 0.51}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1167248cd338764b934dd270537b6f9
+      internalID: -250525470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_10
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 512
+        width: 45
+        height: 53
+      alignment: 9
+      pivot: {x: 0.5, y: 0.505}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 173a19099ec010f449fc42324ed5f289
+      internalID: -1718521612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_11
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 512
+        width: 45
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.49}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e780f1ac3836a74f9fb05cc3dc411ea
+      internalID: -490932825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 448
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab511e20b1e1b3547bc972411487f69a
+      internalID: -42687301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 448
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f67b67eb1bc3ac74d9b293e24260fdb5
+      internalID: 283825967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_26
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 448
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965dfeddcb218ca4f91d55caf38b4f29
+      internalID: -202014467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_27
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 448
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97c9a277aff844c46a596ec5d348bbb7
+      internalID: 774157772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_40
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 384
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d4812f1c55952d4aaa268c311f411ec
+      internalID: -1795778463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_41
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 384
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee92ef9e027e02449ef2da943674722
+      internalID: 175307536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_42
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 384
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9584269ec14e80f42b16edceb5d5a375
+      internalID: -932248368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_43
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 384
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31745eaaa069b2c479e262c6b7a2621d
+      internalID: 867530637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_56
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 320
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93208ebc31ad46048be258f54382e96b
+      internalID: -1170467654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_57
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 320
+        width: 32
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7af75370ec4924cb1ae1120583f2a4
+      internalID: -867797571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_58
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 320
+        width: 34
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 322a9b18f21ee5a45a830a155a26e475
+      internalID: 665231148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_59
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 320
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0411b2a0aaf4a94e9756be311daaffe
+      internalID: 12334459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_72
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 256
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5965dc5f2c1c6b44aeda00bbb32c9a7
+      internalID: 280791196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_73
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 256
+        width: 38
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7350c4a15c2d94da3d9254d7ad8ef9
+      internalID: 1410653200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_74
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 256
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d400a926236dad94e8018d1ae404e76c
+      internalID: 969556627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_75
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 256
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ed59aa9a8ecd6844abc2bb945f42ca7
+      internalID: 990506567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_90
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 192
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afec3b3ba77aa9c47a62af70bf34eef9
+      internalID: 372354104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_94
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 192
+        width: 46
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218212b022a5a0a438e8ddde23b864d5
+      internalID: 967725341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_98
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 192
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e5afe06f073da43beaf00f239994a1
+      internalID: -364575879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_100
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 192
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0572ffc1a95cfc4ca7ceb7744449d1f
+      internalID: 1659787637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_101
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 128
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b30e0e852d0df9408f7f14e1a0ecaed
+      internalID: 155164580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_102
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 128
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f514872c9c68234e8b75ba76c0b8fb4
+      internalID: 59863435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_103
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 128
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89cef21f80b5ce4db26a33267756f0d
+      internalID: 1517172404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_104
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 128
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0e03de094f418b4bba52a7891b8acd2
+      internalID: 1306811441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_109
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 64
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd275583708d574fbf564c80df1fd9d
+      internalID: 433829233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_110
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 64
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 113e2451990a58b468c1574aed7835a0
+      internalID: 1299502868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_111
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 64
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 536c0a8276cfe4d45a90119aeba5f66e
+      internalID: 1107478401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_112
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 64
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55950b2c8f8df8c479fe8ced74f4fc19
+      internalID: -2078905251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_115
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 0
+        width: 47
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef426901e2ec9f447901d3b33fa88bb0
+      internalID: -418034752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DwarfIdle_116
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 0
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f9bb5339ae81343b08b70157ce0956
+      internalID: -1363654095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      DwarfIdle_3: 489079810
+      DwarfIdle_20: -454421609
+      DwarfIdle_70: 1607675607
+      DwarfIdle_73: 1410653200
+      DwarfIdle_77: -1215994471
+      DwarfIdle_102: 59863435
+      DwarfIdle_97: 861942089
+      DwarfIdle_99: -1589553656
+      DwarfIdle_90: 372354104
+      DwarfIdle_25: 283825967
+      DwarfIdle_30: -1374391192
+      DwarfIdle_13: -1977879603
+      DwarfIdle_103: 1517172404
+      DwarfIdle_89: 1397835548
+      DwarfIdle_71: -652557082
+      DwarfIdle_104: 1306811441
+      DwarfIdle_15: -2075226781
+      DwarfIdle_53: 680418709
+      DwarfIdle_34: 1713077458
+      DwarfIdle_56: -1170467654
+      DwarfIdle_31: 146776122
+      DwarfIdle_44: -1764228173
+      DwarfIdle_54: 1081521851
+      DwarfIdle_24: -42687301
+      DwarfIdle_10: -1718521612
+      DwarfIdle_66: -74170234
+      DwarfIdle_83: 432056149
+      DwarfIdle_55: 1884752329
+      DwarfIdle_95: -971004907
+      DwarfIdle_88: 95894238
+      DwarfIdle_78: 365325250
+      DwarfIdle_116: -1363654095
+      DwarfIdle_5: 1757495800
+      DwarfIdle_61: -1302861271
+      DwarfIdle_98: -364575879
+      DwarfIdle_42: -932248368
+      DwarfIdle_43: 867530637
+      DwarfIdle_100: 1659787637
+      DwarfIdle_63: -1917051082
+      DwarfIdle_41: 175307536
+      DwarfIdle_107: 1408800851
+      DwarfIdle_40: -1795778463
+      DwarfIdle_114: -1800197284
+      DwarfIdle_91: 2047638718
+      DwarfIdle_112: -2078905251
+      DwarfIdle_28: 1282447221
+      DwarfIdle_16: 1230684936
+      DwarfIdle_33: -1225283838
+      DwarfIdle_87: -1136661167
+      DwarfIdle_19: -560765185
+      DwarfIdle_96: 1955735466
+      DwarfIdle_49: -272104680
+      DwarfIdle_1: -919920516
+      DwarfIdle_18: -1748187915
+      DwarfIdle_115: -418034752
+      DwarfIdle_79: -1643615650
+      DwarfIdle_27: 774157772
+      DwarfIdle_11: -490932825
+      DwarfIdle_22: 1356947635
+      DwarfIdle_46: 534979893
+      DwarfIdle_69: -141628212
+      DwarfIdle_105: 1680299282
+      DwarfIdle_9: -250525470
+      DwarfIdle_4: 1035655211
+      DwarfIdle_84: 1546186023
+      DwarfIdle_12: 592769197
+      DwarfIdle_110: 1299502868
+      DwarfIdle_14: -591624599
+      DwarfIdle_35: -571944097
+      DwarfIdle_109: 433829233
+      DwarfIdle_37: 657431546
+      DwarfIdle_65: 552621129
+      DwarfIdle_60: 603536416
+      DwarfIdle_8: 1740799973
+      DwarfIdle_68: 1352988404
+      DwarfIdle_2: -634818605
+      DwarfIdle_67: -2121080336
+      DwarfIdle_94: 967725341
+      DwarfIdle_0: 476782684
+      DwarfIdle_72: 280791196
+      DwarfIdle_7: 1333250042
+      DwarfIdle_85: -900502132
+      DwarfIdle_82: 987090670
+      DwarfIdle_59: 12334459
+      DwarfIdle_64: -168569792
+      DwarfIdle_32: 1252447256
+      DwarfIdle_57: -867797571
+      DwarfIdle_36: -1803933026
+      DwarfIdle_86: 1053026978
+      DwarfIdle_17: 611766459
+      DwarfIdle_58: 665231148
+      DwarfIdle_39: 647469796
+      DwarfIdle_92: -228785413
+      DwarfIdle_76: -1262128016
+      DwarfIdle_81: 1802858247
+      DwarfIdle_106: -923246253
+      DwarfIdle_48: -1709965628
+      DwarfIdle_74: 969556627
+      DwarfIdle_23: 1542836227
+      DwarfIdle_26: -202014467
+      DwarfIdle_21: 1024543529
+      DwarfIdle_111: 1107478401
+      DwarfIdle_80: -12671138
+      DwarfIdle_6: 2045510811
+      DwarfIdle_113: 1306541030
+      DwarfIdle_93: 558957937
+      DwarfIdle_38: -1380565912
+      DwarfIdle_75: 990506567
+      DwarfIdle_51: -239651530
+      DwarfIdle_62: -235402176
+      DwarfIdle_50: -995846212
+      DwarfIdle_45: 1883133859
+      DwarfIdle_47: 1671148943
+      DwarfIdle_52: -1187643720
+      DwarfIdle_101: 155164580
+      DwarfIdle_29: -1062414830
+      DwarfIdle_108: -1268020528
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
